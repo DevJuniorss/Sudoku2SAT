@@ -174,7 +174,6 @@ def print_board(board):
     print(separator)
 
 
-# FUNCAO PRINCIPAL
 def main():
 
     # Sudoku 1
